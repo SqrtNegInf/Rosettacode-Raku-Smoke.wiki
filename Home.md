@@ -1,3 +1,1 @@
-Un-welcome to the Rosettacode-Perl6-Smoke wiki!
-
-Go Away!
+A really big welcome to the Rosettacode-Perl6-Smoke wiki!
